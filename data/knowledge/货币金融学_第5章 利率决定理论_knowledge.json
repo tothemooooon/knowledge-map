@@ -1,0 +1,881 @@
+{
+  "document_info": {
+    "file_name": "第5章 利率决定理论.pptx",
+    "subject_area": "货币金融学",
+    "total_slides": 20
+  },
+  "entities": [
+    {
+      "name": "利率",
+      "category": "货币概念",
+      "description": "",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 1.0,
+      "slide_number": 1,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "理论",
+      "category": "其他概念",
+      "description": "",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 1,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "资产",
+      "category": "其他概念",
+      "description": "第一节 资产需求的决定因素和资产需求理论 一、资产需求的决定因素\n（1）财富(wealth),个人拥有的全部资源，包括所有种类的资产",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 2,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "因素",
+      "category": "其他概念",
+      "description": "第一节 资产需求的决定因素和资产需求理论 一、资产需求的决定因素\n（1）财富(wealth),个人拥有的全部资源，包括所有种类的资产",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 2,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "财富",
+      "category": "其他概念",
+      "description": "第一节 资产需求的决定因素和资产需求理论 一、资产需求的决定因素\n（1）财富(wealth),个人拥有的全部资源，包括所有种类的资产",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 2,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "个人",
+      "category": "其他概念",
+      "description": "第一节 资产需求的决定因素和资产需求理论 一、资产需求的决定因素\n（1）财富(wealth),个人拥有的全部资源，包括所有种类的资产",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 2,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "全部",
+      "category": "其他概念",
+      "description": "第一节 资产需求的决定因素和资产需求理论 一、资产需求的决定因素\n（1）财富(wealth),个人拥有的全部资源，包括所有种类的资产",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 2,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "资源",
+      "category": "其他概念",
+      "description": "第一节 资产需求的决定因素和资产需求理论 一、资产需求的决定因素\n（1）财富(wealth),个人拥有的全部资源，包括所有种类的资产",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 2,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "种类",
+      "category": "其他概念",
+      "description": "第一节 资产需求的决定因素和资产需求理论 一、资产需求的决定因素\n（1）财富(wealth),个人拥有的全部资源，包括所有种类的资产",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 2,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "回报率",
+      "category": "其他概念",
+      "description": "（2）预期回报率(expected return),即与其他资产相比，某种资产在下一期的预期收益",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 2,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "收益",
+      "category": "其他概念",
+      "description": "（2）预期回报率(expected return),即与其他资产相比，某种资产在下一期的预期收益",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 2,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "风险",
+      "category": "其他概念",
+      "description": "（3）风险(risk),与其它资产相比，某种资产收益率的不确定性水平",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 2,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "收益率",
+      "category": "其他概念",
+      "description": "（3）风险(risk),与其它资产相比，某种资产收益率的不确定性水平",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 1.0,
+      "slide_number": 2,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "不确定性",
+      "category": "其他概念",
+      "description": "（3）风险(risk),与其它资产相比，某种资产收益率的不确定性水平",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 2,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "水平",
+      "category": "其他概念",
+      "description": "（3）风险(risk),与其它资产相比，某种资产收益率的不确定性水平",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 2,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "流动性",
+      "category": "其他概念",
+      "description": "（4）流动性(liquidity),与其他资产相比，某种资产变现的速度和难易程度",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 1.0,
+      "slide_number": 2,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "速度",
+      "category": "其他概念",
+      "description": "（4）流动性(liquidity),与其他资产相比，某种资产变现的速度和难易程度",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 2,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "程度",
+      "category": "其他概念",
+      "description": "（4）流动性(liquidity),与其他资产相比，某种资产变现的速度和难易程度",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 2,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "需求量",
+      "category": "其他概念",
+      "description": "二、资产需求理论 表5-1 资产需求量对于财富、预期收益率、风险和流动性等变动情况的反映",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 3,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "情况",
+      "category": "其他概念",
+      "description": "二、资产需求理论 表5-1 资产需求量对于财富、预期收益率、风险和流动性等变动情况的反映",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 3,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "债券市场",
+      "category": "金融工具",
+      "description": "第二节 债券市场的供给和需求 一、债券需求曲线\n  需求曲线向右下倾斜，表示在其他经济变量保持不变的前提下，债券的需求量和价格负相关（和利率正相关）",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 4,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "债券",
+      "category": "金融工具",
+      "description": "第二节 债券市场的供给和需求 一、债券需求曲线\n  需求曲线向右下倾斜，表示在其他经济变量保持不变的前提下，债券的需求量和价格负相关（和利率正相关）",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 1.0,
+      "slide_number": 4,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "曲线",
+      "category": "其他概念",
+      "description": "第二节 债券市场的供给和需求 一、债券需求曲线\n  需求曲线向右下倾斜，表示在其他经济变量保持不变的前提下，债券的需求量和价格负相关（和利率正相关）",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 4,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "经济",
+      "category": "其他概念",
+      "description": "第二节 债券市场的供给和需求 一、债券需求曲线\n  需求曲线向右下倾斜，表示在其他经济变量保持不变的前提下，债券的需求量和价格负相关（和利率正相关）",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 4,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "前提",
+      "category": "其他概念",
+      "description": "第二节 债券市场的供给和需求 一、债券需求曲线\n  需求曲线向右下倾斜，表示在其他经济变量保持不变的前提下，债券的需求量和价格负相关（和利率正相关）",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 4,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "价格",
+      "category": "其他概念",
+      "description": "第二节 债券市场的供给和需求 一、债券需求曲线\n  需求曲线向右下倾斜，表示在其他经济变量保持不变的前提下，债券的需求量和价格负相关（和利率正相关）",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 4,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "负相关",
+      "category": "其他概念",
+      "description": "第二节 债券市场的供给和需求 一、债券需求曲线\n  需求曲线向右下倾斜，表示在其他经济变量保持不变的前提下，债券的需求量和价格负相关（和利率正相关）",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 4,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "供给量",
+      "category": "其他概念",
+      "description": "二、债券供给曲线\n  供给曲线向右上倾斜，表示在其他经济变量保持不变的前提下，债券的供给量和价格正相关（与利率负相关）",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 4,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "市场",
+      "category": "其他概念",
+      "description": "第二节 债券市场的供给和需求 一、债券需求曲线\n  需求曲线向右下倾斜，表示在其他经济变量保持不变的前提下，债券的需求量和价格负相关（和利率正相关）",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 4,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "条件",
+      "category": "其他概念",
+      "description": "三、市场均衡\n市场均衡（market equilibrium）是指在给定价格条件下，人们愿意购买（需求）和出售（供给）的数量相等时的状态",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 4,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "人们",
+      "category": "其他概念",
+      "description": "三、市场均衡\n市场均衡（market equilibrium）是指在给定价格条件下，人们愿意购买（需求）和出售（供给）的数量相等时的状态",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 4,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "数量",
+      "category": "其他概念",
+      "description": "三、市场均衡\n市场均衡（market equilibrium）是指在给定价格条件下，人们愿意购买（需求）和出售（供给）的数量相等时的状态",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 4,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "状态",
+      "category": "其他概念",
+      "description": "三、市场均衡\n市场均衡（market equilibrium）是指在给定价格条件下，人们愿意购买（需求）和出售（供给）的数量相等时的状态",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 4,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "区分",
+      "category": "其他概念",
+      "description": "第三节、利率决定的债券供求分析 注意区分：\n“沿需求（供给）曲线移动”：由债券价格（或利率）变动引起的需求量（供给量）的变动，是沿需求（供给）曲线的移动",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 6,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "经济周期",
+      "category": "其他概念",
+      "description": "一、债券需求曲线的移动 引起需求曲线位移的因素包括：\n   1.财富：\n（1）在经济周期的扩张阶段",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 7,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "阶段",
+      "category": "其他概念",
+      "description": "一、债券需求曲线的移动 引起需求曲线位移的因素包括：\n   1.财富：\n（1）在经济周期的扩张阶段",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 7,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "储蓄",
+      "category": "其他概念",
+      "description": "（2）储蓄倾向增加，财富增加，债券需求量增加，需求曲线向右方移动",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 7,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "替代",
+      "category": "其他概念",
+      "description": "2.债券的预期回报率——预期利率、可替代资产预期回报率和预期通货膨胀率：\n未来的预期利率越高，长期债券的预期回报率率就会越低，导致债券需求减少，债券需求曲线左移，从而债券均衡价格下降，均衡利率上升",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 8,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "左移",
+      "category": "其他概念",
+      "description": "2.债券的预期回报率——预期利率、可替代资产预期回报率和预期通货膨胀率：\n未来的预期利率越高，长期债券的预期回报率率就会越低，导致债券需求减少，债券需求曲线左移，从而债券均衡价格下降，均衡利率上升",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 8,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "价格下降",
+      "category": "其他概念",
+      "description": "2.债券的预期回报率——预期利率、可替代资产预期回报率和预期通货膨胀率：\n未来的预期利率越高，长期债券的预期回报率率就会越低，导致债券需求减少，债券需求曲线左移，从而债券均衡价格下降，均衡利率上升",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 8,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "实际利率",
+      "category": "货币概念",
+      "description": "预期通货膨胀率上升，债券的实际利率下降，其预期收益率相对下降，债券需求减少，债券需求曲线左移",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.8,
+      "slide_number": 8,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "实体",
+      "category": "其他概念",
+      "description": "预期通货膨胀率上升，实体资产预期收益率提高，债券预期收益率相对下降，债券需求减少，债券需求曲线左移",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 8,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "右移",
+      "category": "其他概念",
+      "description": "可替代资产风险水平的提高将会导致债券需求的提高，债券需求曲线右移",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 9,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "投资",
+      "category": "其他概念",
+      "description": "二、债券供给曲线的移动 引起债券供给曲线的因素包括：\n（1）投资机会的预期盈利能力",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 11,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "机会",
+      "category": "其他概念",
+      "description": "二、债券供给曲线的移动 引起债券供给曲线的因素包括：\n（1）投资机会的预期盈利能力",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 11,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "盈利",
+      "category": "其他概念",
+      "description": "二、债券供给曲线的移动 引起债券供给曲线的因素包括：\n（1）投资机会的预期盈利能力",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 11,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "能力",
+      "category": "其他概念",
+      "description": "二、债券供给曲线的移动 引起债券供给曲线的因素包括：\n（1）投资机会的预期盈利能力",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 11,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "同理",
+      "category": "其他概念",
+      "description": "同理，在经济周期的衰退阶段，投资机会的预期盈利能力将会减少，债券供给下降，供给曲线左移",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 11,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "政府",
+      "category": "其他概念",
+      "description": "政府财政赤字越大，债券供给数量就越高，债券供给曲线右移",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 11,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "财政赤字",
+      "category": "其他概念",
+      "description": "政府财政赤字越大，债券供给数量就越高，债券供给曲线右移",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 11,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "费雪",
+      "category": "其他概念",
+      "description": "拓展5-1预期通货膨胀率导致的利率变动：费雪效应 结论：预期通货膨胀率与利率正相关\n预期通胀率提高，债券供给曲线右移，需求左移，债券价格下降，收益率上升",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "效应",
+      "category": "其他概念",
+      "description": "拓展5-1预期通货膨胀率导致的利率变动：费雪效应 结论：预期通货膨胀率与利率正相关\n预期通胀率提高，债券供给曲线右移，需求左移，债券价格下降，收益率上升",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "结论",
+      "category": "其他概念",
+      "description": "拓展5-1预期通货膨胀率导致的利率变动：费雪效应 结论：预期通货膨胀率与利率正相关\n预期通胀率提高，债券供给曲线右移，需求左移，债券价格下降，收益率上升",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "幅度",
+      "category": "其他概念",
+      "description": "债券均衡数量的变动则既可能上升也可能下降，取决于需求曲线和供给曲线移动的幅度",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "关系",
+      "category": "其他概念",
+      "description": "拓展5-2经济周期扩张导致的利率变动 结论：经济周期扩张与利率的关系，债券供求理论无法得出确切结果，但实际经济数据显示经济周期扩张，利率上升",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 13,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "无法",
+      "category": "其他概念",
+      "description": "拓展5-2经济周期扩张导致的利率变动 结论：经济周期扩张与利率的关系，债券供求理论无法得出确切结果，但实际经济数据显示经济周期扩张，利率上升",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 13,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "结果",
+      "category": "其他概念",
+      "description": "拓展5-2经济周期扩张导致的利率变动 结论：经济周期扩张与利率的关系，债券供求理论无法得出确切结果，但实际经济数据显示经济周期扩张，利率上升",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 13,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "实际",
+      "category": "其他概念",
+      "description": "拓展5-2经济周期扩张导致的利率变动 结论：经济周期扩张与利率的关系，债券供求理论无法得出确切结果，但实际经济数据显示经济周期扩张，利率上升",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 13,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "数据",
+      "category": "其他概念",
+      "description": "拓展5-2经济周期扩张导致的利率变动 结论：经济周期扩张与利率的关系，债券供求理论无法得出确切结果，但实际经济数据显示经济周期扩张，利率上升",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 13,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "货币",
+      "category": "货币概念",
+      "description": "第四节 利率决定的货币供求分析 一、货币供求分析和债券供求分析的联系\n\n凯恩斯创立了流动性偏好理论模型（Liquidity Preference Framework），通过对货币市场的供求分析来说明均...",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 1.0,
+      "slide_number": 14,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "联系",
+      "category": "其他概念",
+      "description": "第四节 利率决定的货币供求分析 一、货币供求分析和债券供求分析的联系\n\n凯恩斯创立了流动性偏好理论模型（Liquidity Preference Framework），通过对货币市场的供求分析来说明均...",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 14,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "模型",
+      "category": "其他概念",
+      "description": "第四节 利率决定的货币供求分析 一、货币供求分析和债券供求分析的联系\n\n凯恩斯创立了流动性偏好理论模型（Liquidity Preference Framework），通过对货币市场的供求分析来说明均...",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 14,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "机制",
+      "category": "其他概念",
+      "description": "第四节 利率决定的货币供求分析 一、货币供求分析和债券供求分析的联系\n\n凯恩斯创立了流动性偏好理论模型（Liquidity Preference Framework），通过对货币市场的供求分析来说明均...",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 14,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "货币供给",
+      "category": "货币概念",
+      "description": "二、货币供给、需求和均衡利率 货币需求：取决于流动性偏好（会在货币需求理论模块详细介绍，目前先用机会成本的概念加以理解）",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.8,
+      "slide_number": 15,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "货币需求",
+      "category": "货币概念",
+      "description": "二、货币供给、需求和均衡利率 货币需求：取决于流动性偏好（会在货币需求理论模块详细介绍，目前先用机会成本的概念加以理解）",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.8,
+      "slide_number": 15,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "模块",
+      "category": "其他概念",
+      "description": "二、货币供给、需求和均衡利率 货币需求：取决于流动性偏好（会在货币需求理论模块详细介绍，目前先用机会成本的概念加以理解）",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 15,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "概念",
+      "category": "其他概念",
+      "description": "二、货币供给、需求和均衡利率 货币需求：取决于流动性偏好（会在货币需求理论模块详细介绍，目前先用机会成本的概念加以理解）",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 15,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "当局",
+      "category": "其他概念",
+      "description": "货币供给：取决于货币当局\u000b政策的一个外生变量，因此\u000b在M-r坐标系中，货币供\u000b给曲线 Ms是一条垂直于横\u000b轴的直线",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 15,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "政策",
+      "category": "其他概念",
+      "description": "货币供给：取决于货币当局\u000b政策的一个外生变量，因此\u000b在M-r坐标系中，货币供\u000b给曲线 Ms是一条垂直于横\u000b轴的直线",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 15,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "坐标系",
+      "category": "其他概念",
+      "description": "货币供给：取决于货币当局\u000b政策的一个外生变量，因此\u000b在M-r坐标系中，货币供\u000b给曲线 Ms是一条垂直于横\u000b轴的直线",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 15,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "直线",
+      "category": "其他概念",
+      "description": "货币供给：取决于货币当局\u000b政策的一个外生变量，因此\u000b在M-r坐标系中，货币供\u000b给曲线 Ms是一条垂直于横\u000b轴的直线",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 15,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "价格水平",
+      "category": "其他概念",
+      "description": "第五节 流动性偏好理论中的均衡利率变动 一、货币需求曲线和供给曲线的移动\n货币需求的变动\u000b导致货币需求曲线发生移动的因素有两个，即收入和价格水平",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 16,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "价值",
+      "category": "其他概念",
+      "description": "收入效应：随着经济的扩张，收入的增加，人们希望持有更多的货币作为价值贮藏和完成更多的交易",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 16,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "交易",
+      "category": "其他概念",
+      "description": "收入效应：随着经济的扩张，收入的增加，人们希望持有更多的货币作为价值贮藏和完成更多的交易",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 16,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "收入水平",
+      "category": "其他概念",
+      "description": "即，收入水平提高，会导致货币需求增加，需求曲线右移",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 16,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "周期性",
+      "category": "其他概念",
+      "description": "（利率的顺周期性）\n价格水平效应：当物价水平上升时，同样名义货币量的价值下降，所能购买的商品和劳务少于涨价以前",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 16,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "物价水平",
+      "category": "其他概念",
+      "description": "（利率的顺周期性）\n价格水平效应：当物价水平上升时，同样名义货币量的价值下降，所能购买的商品和劳务少于涨价以前",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 1.0,
+      "slide_number": 16,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "上升时",
+      "category": "其他概念",
+      "description": "（利率的顺周期性）\n价格水平效应：当物价水平上升时，同样名义货币量的价值下降，所能购买的商品和劳务少于涨价以前",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 16,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "名义",
+      "category": "其他概念",
+      "description": "（利率的顺周期性）\n价格水平效应：当物价水平上升时，同样名义货币量的价值下降，所能购买的商品和劳务少于涨价以前",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 16,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "商品",
+      "category": "其他概念",
+      "description": "（利率的顺周期性）\n价格水平效应：当物价水平上升时，同样名义货币量的价值下降，所能购买的商品和劳务少于涨价以前",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 16,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "涨价",
+      "category": "其他概念",
+      "description": "（利率的顺周期性）\n价格水平效应：当物价水平上升时，同样名义货币量的价值下降，所能购买的商品和劳务少于涨价以前",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 16,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "中央银行",
+      "category": "金融机构",
+      "description": "货币供给的变动\u000b凯恩斯假定货币供给完全受中央银行的控制，由中央银行操纵的货币供应的增加将使货币供给曲线右移",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 1.0,
+      "slide_number": 16,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "课堂",
+      "category": "其他概念",
+      "description": "均衡利率的变动 课堂拓展：利率具有顺周期性（2）",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 17,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "经济运行",
+      "category": "其他概念",
+      "description": "但货币供给量的提高并不能保证“其他经济变量保持不变”，而是会对经济运行过程产生其他的效应，从而导致利率上升",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 18,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "过程",
+      "category": "其他概念",
+      "description": "但货币供给量的提高并不能保证“其他经济变量保持不变”，而是会对经济运行过程产生其他的效应，从而导致利率上升",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 18,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "产生",
+      "category": "其他概念",
+      "description": "但货币供给量的提高并不能保证“其他经济变量保持不变”，而是会对经济运行过程产生其他的效应，从而导致利率上升",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 18,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "供应量",
+      "category": "其他概念",
+      "description": "如果这种效应足够大，那么在货币供应量提高时，利率完全有可能随之上升",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 18,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "扩张性",
+      "category": "其他概念",
+      "description": "这些效应包括：\n收入效应：由于货币供给增加对经济产生扩张性影响，提高了国民收入和财富，导致货币需求曲线右移，利率上升",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 18,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "国民收入",
+      "category": "其他概念",
+      "description": "这些效应包括：\n收入效应：由于货币供给增加对经济产生扩张性影响，提高了国民收入和财富，导致货币需求曲线右移，利率上升",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 18,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "整体",
+      "category": "其他概念",
+      "description": "价格水平效应：货币供给增加也能导致整体物价水平的上升",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 18,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "通货膨胀",
+      "category": "其他概念",
+      "description": "通货膨胀预期效应：货币供给增加，可能使人们预期未来价格水平会更高，从而导致通货膨胀预期",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.8,
+      "slide_number": 18,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "比率",
+      "category": "其他概念",
+      "description": "拓展5-3  提高货币供给增长比率能够降低利率吗",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 19,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "降低利率",
+      "category": "货币概念",
+      "description": "拓展5-3  提高货币供给增长比率能够降低利率吗",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 19,
+      "subject_area": "货币金融学"
+    },
+    {
+      "name": "物价",
+      "category": "其他概念",
+      "description": "通货膨胀预期效应一开始就超过了流动性效应，一段时间后收入效应和物价效应进一步促使利率提高",
+      "source": "第5章 利率决定理论.pptx",
+      "confidence": 0.7,
+      "slide_number": 19,
+      "subject_area": "货币金融学"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "第5章 利率",
+      "predicate": "影响",
+      "object": "理论",
+      "confidence": 0.7,
+      "source": "第5章 利率决定理论.pptx",
+      "slide_number": 1,
+      "subject_area": "货币金融学"
+    }
+  ],
+  "hierarchies": [],
+  "statistics": {
+    "total_entities": 94,
+    "total_relations": 1,
+    "total_hierarchies": 0,
+    "entity_categories": {
+      "货币概念": 6,
+      "其他概念": 85,
+      "金融工具": 2,
+      "金融机构": 1
+    },
+    "relation_types": {
+      "影响": 1
+    }
+  }
+}

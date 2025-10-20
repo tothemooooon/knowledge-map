@@ -1,0 +1,3293 @@
+{
+  "document_info": {
+    "file_name": "第五章：识别和估计项目现金流.pptx",
+    "subject_area": "公司金融",
+    "total_slides": 98
+  },
+  "entities": [
+    {
+      "name": "资本预算",
+      "category": "其他概念",
+      "description": "掌握资本预算分析的关键 秋季 2024 第五章：识别和估计项目现金流 西南财经大学 | 金融学院 |《公司金融学》",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8,
+      "slide_number": 1,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "关键",
+      "category": "其他概念",
+      "description": "掌握资本预算分析的关键 秋季 2024 第五章：识别和估计项目现金流 西南财经大学 | 金融学院 |《公司金融学》",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 1,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "项目",
+      "category": "其他概念",
+      "description": "掌握资本预算分析的关键 秋季 2024 第五章：识别和估计项目现金流 西南财经大学 | 金融学院 |《公司金融学》",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 1,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "现金流",
+      "category": "其他概念",
+      "description": "掌握资本预算分析的关键 秋季 2024 第五章：识别和估计项目现金流 西南财经大学 | 金融学院 |《公司金融学》",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 1.0,
+      "slide_number": 1,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "西南财经大学",
+      "category": "其他概念",
+      "description": "掌握资本预算分析的关键 秋季 2024 第五章：识别和估计项目现金流 西南财经大学 | 金融学院 |《公司金融学》",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 1,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "金融",
+      "category": "其他概念",
+      "description": "掌握资本预算分析的关键 秋季 2024 第五章：识别和估计项目现金流 西南财经大学 | 金融学院 |《公司金融学》",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 1,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "学院",
+      "category": "其他概念",
+      "description": "掌握资本预算分析的关键 秋季 2024 第五章：识别和估计项目现金流 西南财经大学 | 金融学院 |《公司金融学》",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 1,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "公司",
+      "category": "公司概念",
+      "description": "掌握资本预算分析的关键 秋季 2024 第五章：识别和估计项目现金流 西南财经大学 | 金融学院 |《公司金融学》",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 1.0,
+      "slide_number": 1,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "金融学",
+      "category": "其他概念",
+      "description": "掌握资本预算分析的关键 秋季 2024 第五章：识别和估计项目现金流 西南财经大学 | 金融学院 |《公司金融学》",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 1,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "目录",
+      "category": "其他概念",
+      "description": "目录 01.现金流识别的原则 02.相关现金流的识别 05.本章小结 06.延伸阅读 03.相关现金流的估算 07.思考题 04.不确定性与项目分析",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 2,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "原则",
+      "category": "其他概念",
+      "description": "目录 01.现金流识别的原则 02.相关现金流的识别 05.本章小结 06.延伸阅读 03.相关现金流的估算 07.思考题 04.不确定性与项目分析",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 2,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "小结",
+      "category": "其他概念",
+      "description": "目录 01.现金流识别的原则 02.相关现金流的识别 05.本章小结 06.延伸阅读 03.相关现金流的估算 07.思考题 04.不确定性与项目分析",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 2,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "思考题",
+      "category": "其他概念",
+      "description": "目录 01.现金流识别的原则 02.相关现金流的识别 05.本章小结 06.延伸阅读 03.相关现金流的估算 07.思考题 04.不确定性与项目分析",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 2,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "不确定性",
+      "category": "其他概念",
+      "description": "目录 01.现金流识别的原则 02.相关现金流的识别 05.本章小结 06.延伸阅读 03.相关现金流的估算 07.思考题 04.不确定性与项目分析",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 2,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "实际",
+      "category": "其他概念",
+      "description": "01 实际现金流原则和相关/不相关原则 现金流识别的原则",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 3,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "过程",
+      "category": "其他概念",
+      "description": "现金流识别的原则——引入 在项目现金流的识别过程中，要遵循实际现金流原则和相关/不相关原则",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 4,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "时间",
+      "category": "其他概念",
+      "description": "现金流必须按它们的实际发生时间测量，即在此期间内实际收到或支出的现金",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 4,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "现金",
+      "category": "其他概念",
+      "description": "现金流识别的原则——引入 在项目现金流的识别过程中，要遵循实际现金流原则和相关/不相关原则",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 4,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "投资决策",
+      "category": "投融资概念",
+      "description": "实际现金流原则（Actual Cash-flow Principle） 与投资决策相关的现金流仅仅是指如实施投资将引起公司总现金状况变动的那部分现金流",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 4,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "投资",
+      "category": "投融资概念",
+      "description": "实际现金流原则（Actual Cash-flow Principle） 与投资决策相关的现金流仅仅是指如实施投资将引起公司总现金状况变动的那部分现金流",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 1.0,
+      "slide_number": 4,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "状况",
+      "category": "其他概念",
+      "description": "实际现金流原则（Actual Cash-flow Principle） 与投资决策相关的现金流仅仅是指如实施投资将引起公司总现金状况变动的那部分现金流",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 4,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "部分",
+      "category": "其他概念",
+      "description": "实际现金流原则（Actual Cash-flow Principle） 与投资决策相关的现金流仅仅是指如实施投资将引起公司总现金状况变动的那部分现金流",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 4,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "示例",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 6,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "产生",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 6,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "税费",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 6,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "利润",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 6,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "数据",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 6,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "利润表",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 1.0,
+      "slide_number": 6,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "基础",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 6,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "权责",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 6,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "费用",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 6,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "记录",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 6,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "记账",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 6,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "货币",
+      "category": "其他概念",
+      "description": "现金流识别的原则——实际现金流原则 通货膨胀的影响\n项目未来现金流的货币价值必须用预计未来的当时价格和成本来计算，而不是现在的价格和成本",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 7,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "价值",
+      "category": "其他概念",
+      "description": "现金流识别的原则——实际现金流原则 通货膨胀的影响\n项目未来现金流的货币价值必须用预计未来的当时价格和成本来计算，而不是现在的价格和成本",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 7,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "价格",
+      "category": "其他概念",
+      "description": "现金流识别的原则——实际现金流原则 通货膨胀的影响\n项目未来现金流的货币价值必须用预计未来的当时价格和成本来计算，而不是现在的价格和成本",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 7,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "成本",
+      "category": "其他概念",
+      "description": "现金流识别的原则——实际现金流原则 通货膨胀的影响\n项目未来现金流的货币价值必须用预计未来的当时价格和成本来计算，而不是现在的价格和成本",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 7,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "名义",
+      "category": "其他概念",
+      "description": "使用考虑了预期通货膨胀的现金流，即名义现金流 与项目相关的价格和成本由于通货膨胀预计要提高 使用考虑了预期通货膨胀的项目净现值或与项目的内部收益率进行比较的资本成本",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 7,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "净现值",
+      "category": "其他概念",
+      "description": "使用考虑了预期通货膨胀的现金流，即名义现金流 与项目相关的价格和成本由于通货膨胀预计要提高 使用考虑了预期通货膨胀的项目净现值或与项目的内部收益率进行比较的资本成本",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8,
+      "slide_number": 7,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "收益率",
+      "category": "其他概念",
+      "description": "使用考虑了预期通货膨胀的现金流，即名义现金流 与项目相关的价格和成本由于通货膨胀预计要提高 使用考虑了预期通货膨胀的项目净现值或与项目的内部收益率进行比较的资本成本",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 7,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "资本成本",
+      "category": "其他概念",
+      "description": "使用考虑了预期通货膨胀的现金流，即名义现金流 与项目相关的价格和成本由于通货膨胀预计要提高 使用考虑了预期通货膨胀的项目净现值或与项目的内部收益率进行比较的资本成本",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8,
+      "slide_number": 7,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "NPV",
+      "category": "其他概念",
+      "description": "投资决策是基于项目净现值（NPV）或内部收益率（IRR）做出的",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8,
+      "slide_number": 7,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "IRR",
+      "category": "其他概念",
+      "description": "投资决策是基于项目净现值（NPV）或内部收益率（IRR）做出的",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8,
+      "slide_number": 7,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "恶性",
+      "category": "其他概念",
+      "description": "现金流识别的原则——实际现金流原则 通货膨胀的影响\n出现恶性通货膨胀应该怎么办",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 8,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "贴现率",
+      "category": "其他概念",
+      "description": "使用项目预期的实际现金流来代替项目预期的名义现金流 使用项目预期的实际贴现率来代替项目预期的名义贴现率 01 02 恶性通货膨胀 总结 若现金流中排除了通货膨胀因素，项目资本成本的估计也必须排除该因素",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 8,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "总结",
+      "category": "其他概念",
+      "description": "使用项目预期的实际现金流来代替项目预期的名义现金流 使用项目预期的实际贴现率来代替项目预期的名义贴现率 01 02 恶性通货膨胀 总结 若现金流中排除了通货膨胀因素，项目资本成本的估计也必须排除该因素",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 8,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "因素",
+      "category": "其他概念",
+      "description": "使用项目预期的实际现金流来代替项目预期的名义现金流 使用项目预期的实际贴现率来代替项目预期的名义贴现率 01 02 恶性通货膨胀 总结 若现金流中排除了通货膨胀因素，项目资本成本的估计也必须排除该因素",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 8,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "保持一致",
+      "category": "其他概念",
+      "description": "现金流与资本成本对通货膨胀的处理必须保持一致，在项目预期现金流和资本成本中都应该将它考虑进去",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 8,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "计量",
+      "category": "其他概念",
+      "description": "现金流识别的原则——实际现金流原则 同种货币计量\n当投资决策涉及的价格或成本以外国货币计价时，这些变量必须用预期未来的当时汇率转换成与它们等值的本国货币价值\n\n＄                ￥\n\n...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 9,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "外国",
+      "category": "其他概念",
+      "description": "现金流识别的原则——实际现金流原则 同种货币计量\n当投资决策涉及的价格或成本以外国货币计价时，这些变量必须用预期未来的当时汇率转换成与它们等值的本国货币价值\n\n＄                ￥\n\n...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 9,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "计价",
+      "category": "其他概念",
+      "description": "现金流识别的原则——实际现金流原则 同种货币计量\n当投资决策涉及的价格或成本以外国货币计价时，这些变量必须用预期未来的当时汇率转换成与它们等值的本国货币价值\n\n＄                ￥\n\n...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 9,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "汇率",
+      "category": "其他概念",
+      "description": "现金流识别的原则——实际现金流原则 同种货币计量\n当投资决策涉及的价格或成本以外国货币计价时，这些变量必须用预期未来的当时汇率转换成与它们等值的本国货币价值\n\n＄                ￥\n\n...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 9,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "等值",
+      "category": "其他概念",
+      "description": "现金流识别的原则——实际现金流原则 同种货币计量\n当投资决策涉及的价格或成本以外国货币计价时，这些变量必须用预期未来的当时汇率转换成与它们等值的本国货币价值\n\n＄                ￥\n\n...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 9,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "本国货币",
+      "category": "其他概念",
+      "description": "现金流识别的原则——实际现金流原则 同种货币计量\n当投资决策涉及的价格或成本以外国货币计价时，这些变量必须用预期未来的当时汇率转换成与它们等值的本国货币价值\n\n＄                ￥\n\n...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 9,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "联系",
+      "category": "其他概念",
+      "description": "01.2 相关/不相关原则 有投资决策相联系的相关现金流",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 10,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "增量",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 11,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "差异",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 11,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "情况",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 11,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "差额",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 11,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "保险",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "公寓",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "停车场",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "租金",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "办公室",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "车费",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "汽油费",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "汽车",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "服务费",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "例题",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "大学",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "校区",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "学校",
+      "category": "其他概念",
+      "description": "假设你现在是自己开车上班（这种情形是你拒绝该项目），但是你乘坐学校班车发现没有开车那么累",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "交通车",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "情形",
+      "category": "其他概念",
+      "description": "假设你现在是自己开车上班（这种情形是你拒绝该项目），但是你乘坐学校班车发现没有开车那么累",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "班车",
+      "category": "其他概念",
+      "description": "假设你现在是自己开车上班（这种情形是你拒绝该项目），但是你乘坐学校班车发现没有开车那么累",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "月票",
+      "category": "其他概念",
+      "description": "班车月票是5元，你想知道是否定期坐班车上下班（这种情形是你接受项目）会比自己开车便宜些",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 12,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "车票",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 13,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "保险费",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 13,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "节省",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 13,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "时候",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 13,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "收益",
+      "category": "其他概念",
+      "description": "现金流识别的原则——相关/不相关原则 注：我们不可能将与项目相联系的所有相关收益和成本都进行量化 例题 假设你一个星期有两次都要开车带一位同事去上班，你们之间达成的默契是他每个月会加满一次你的油箱，花...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 16,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "同事",
+      "category": "其他概念",
+      "description": "现金流识别的原则——相关/不相关原则 注：我们不可能将与项目相联系的所有相关收益和成本都进行量化 例题 假设你一个星期有两次都要开车带一位同事去上班，你们之间达成的默契是他每个月会加满一次你的油箱，花...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 16,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "油箱",
+      "category": "其他概念",
+      "description": "现金流识别的原则——相关/不相关原则 注：我们不可能将与项目相联系的所有相关收益和成本都进行量化 例题 假设你一个星期有两次都要开车带一位同事去上班，你们之间达成的默契是他每个月会加满一次你的油箱，花...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 16,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "花费",
+      "category": "其他概念",
+      "description": "现金流识别的原则——相关/不相关原则 注：我们不可能将与项目相联系的所有相关收益和成本都进行量化 例题 假设你一个星期有两次都要开车带一位同事去上班，你们之间达成的默契是他每个月会加满一次你的油箱，花...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 16,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "决策",
+      "category": "其他概念",
+      "description": "这对你上下班的决策是一项相关成本吗",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 16,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "夫人",
+      "category": "其他概念",
+      "description": "是的，如果乘坐班车，你将不再会收到135元\n乘坐班车代替开车的收益就会降到60元一个月（195元减去135元）\n假设你的车仍停在停车场，但是你的夫人决定一个星期要开两次车，那么现在车的利用情况又如何呢",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 16,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "利用",
+      "category": "其他概念",
+      "description": "是的，如果乘坐班车，你将不再会收到135元\n乘坐班车代替开车的收益就会降到60元一个月（195元减去135元）\n假设你的车仍停在停车场，但是你的夫人决定一个星期要开两次车，那么现在车的利用情况又如何呢",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 16,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "旅程",
+      "category": "其他概念",
+      "description": "如果每个月花在这些旅程上的成本（汽油和泊车费）超过60元，那么乘坐班车上下班就要比自己开车贵 当估计一个项目的增量现金流时，所有方面的影响都必须识别\n如果没有考虑到所有的相关成本和收益，就不能正确地估...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 16,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "汽油",
+      "category": "其他概念",
+      "description": "如果每个月花在这些旅程上的成本（汽油和泊车费）超过60元，那么乘坐班车上下班就要比自己开车贵 当估计一个项目的增量现金流时，所有方面的影响都必须识别\n如果没有考虑到所有的相关成本和收益，就不能正确地估...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 16,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "和泊",
+      "category": "其他概念",
+      "description": "如果每个月花在这些旅程上的成本（汽油和泊车费）超过60元，那么乘坐班车上下班就要比自己开车贵 当估计一个项目的增量现金流时，所有方面的影响都必须识别\n如果没有考虑到所有的相关成本和收益，就不能正确地估...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 16,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "方面",
+      "category": "其他概念",
+      "description": "如果每个月花在这些旅程上的成本（汽油和泊车费）超过60元，那么乘坐班车上下班就要比自己开车贵 当估计一个项目的增量现金流时，所有方面的影响都必须识别\n如果没有考虑到所有的相关成本和收益，就不能正确地估...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 16,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "企业",
+      "category": "公司概念",
+      "description": "02 企业资本预算决策的主要任务之一 相关现金流的识别",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 1.0,
+      "slide_number": 17,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "任务",
+      "category": "其他概念",
+      "description": "02 企业资本预算决策的主要任务之一 相关现金流的识别",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 17,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "光华",
+      "category": "其他概念",
+      "description": "相关现金流的识别——引入 例题5-2： 光华照明公司在过去的20年里一直生产和出售照明设备，目前正考虑增加产能",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 18,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "照明设备",
+      "category": "其他概念",
+      "description": "相关现金流的识别——引入 例题5-2： 光华照明公司在过去的20年里一直生产和出售照明设备，目前正考虑增加产能",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 18,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "总经理",
+      "category": "其他概念",
+      "description": "公司总经理最近建议光华照明公司应进入相对高边际利润、高质量的LED照明市场",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 18,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "建议",
+      "category": "其他概念",
+      "description": "公司总经理最近建议光华照明公司应进入相对高边际利润、高质量的LED照明市场",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 18,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "边际",
+      "category": "其他概念",
+      "description": "公司总经理最近建议光华照明公司应进入相对高边际利润、高质量的LED照明市场",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 18,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "高质量",
+      "category": "其他概念",
+      "description": "公司总经理最近建议光华照明公司应进入相对高边际利润、高质量的LED照明市场",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 18,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "市场",
+      "category": "其他概念",
+      "description": "公司总经理最近建议光华照明公司应进入相对高边际利润、高质量的LED照明市场",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 18,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "目的",
+      "category": "其他概念",
+      "description": "以下是该项目的一些特征：",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 18,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "特征",
+      "category": "其他概念",
+      "description": "以下是该项目的一些特征：",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 18,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "准确性",
+      "category": "其他概念",
+      "description": "相关现金流的识别——引入 项目现金流的识别\n特别关注一系列成本\n\n\n\n\n\n\n\n\n\n\n正确地处理这些成本对于项目现金流识别的准确性至关重要 侵蚀成本 机会成本 沉没成本 已分配成本 筹资成本 项目现金流...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 20,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "无法",
+      "category": "其他概念",
+      "description": "相关现金流的识别——沉没成本 沉没成本（Sunk Cost）\n一种已经支付出去了的成本，对决定是接受或拒绝项目的决策选择没有作用\n在投资分析中，相关/不相关原则排除了沉没成本\n沉没成本与投资或不投资的...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 22,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "上马",
+      "category": "其他概念",
+      "description": "相关现金流的识别——沉没成本 沉没成本（Sunk Cost）\n一种已经支付出去了的成本，对决定是接受或拒绝项目的决策选择没有作用\n在投资分析中，相关/不相关原则排除了沉没成本\n沉没成本与投资或不投资的...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 22,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "链接",
+      "category": "其他概念",
+      "description": "相关现金流的识别——沉没成本 链接前例\n付给咨询公司的30000元咨询费是否属于沉没成本",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 23,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "前例",
+      "category": "其他概念",
+      "description": "相关现金流的识别——沉没成本 链接前例\n付给咨询公司的30000元咨询费是否属于沉没成本",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 23,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "管理者",
+      "category": "其他概念",
+      "description": "光华照明公司的管理者在这种情况下该作何选择呢",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 23,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "作何",
+      "category": "其他概念",
+      "description": "光华照明公司的管理者在这种情况下该作何选择呢",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 23,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "原因",
+      "category": "其他概念",
+      "description": "继续进行该项目\n原因1：即使不接受项目，咨询费也不可能收回\n原因2：接受项目不会降低8000元的价值，相反，它能创造10000元的价值\n因此，该30000元咨询费对决定接受该项目的决策选择没有作用，且...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 23,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "有所",
+      "category": "其他概念",
+      "description": "如果已经决定上马LED项目，为了进一步对市场有所了解，需要进行一次调研，则这笔支出不是沉没成本，需要在现金流估计中予以考虑",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 23,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "资源",
+      "category": "其他概念",
+      "description": "相关现金流的识别——机会成本 机会成本（Opportunity Cost）\n如果公司不接受项目，与项目相联系的资源就可以用来产生现金，这种资源的成本\n不涉及现金在公司流入和流出的任何运动\n不能因为它们...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 25,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "交易",
+      "category": "其他概念",
+      "description": "相关现金流的识别——机会成本 机会成本（Opportunity Cost）\n如果公司不接受项目，与项目相联系的资源就可以用来产生现金，这种资源的成本\n不涉及现金在公司流入和流出的任何运动\n不能因为它们...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 25,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "账簿",
+      "category": "其他概念",
+      "description": "相关现金流的识别——机会成本 机会成本（Opportunity Cost）\n如果公司不接受项目，与项目相联系的资源就可以用来产生现金，这种资源的成本\n不涉及现金在公司流入和流出的任何运动\n不能因为它们...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 25,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "损失",
+      "category": "其他概念",
+      "description": "相关现金流的识别——机会成本 机会成本（Opportunity Cost）\n如果公司不接受项目，与项目相联系的资源就可以用来产生现金，这种资源的成本\n不涉及现金在公司流入和流出的任何运动\n不能因为它们...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 25,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "大楼",
+      "category": "其他概念",
+      "description": "相关现金流的识别——机会成本 链接前例\n分析要安放设备的未占用大楼的成本\n接受LED项目的决策\n光华照明公司必须在以后的五年中失去每年10000元的租金收入，这笔潜在的现金“损失”是接受项目的直接后果...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 26,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "后果",
+      "category": "其他概念",
+      "description": "相关现金流的识别——机会成本 链接前例\n分析要安放设备的未占用大楼的成本\n接受LED项目的决策\n光华照明公司必须在以后的五年中失去每年10000元的租金收入，这笔潜在的现金“损失”是接受项目的直接后果...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 26,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "机会",
+      "category": "其他概念",
+      "description": "相关现金流的识别——机会成本 链接前例\n分析要安放设备的未占用大楼的成本\n接受LED项目的决策\n光华照明公司必须在以后的五年中失去每年10000元的租金收入，这笔潜在的现金“损失”是接受项目的直接后果...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 26,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "设施",
+      "category": "其他概念",
+      "description": "仍然存在机会成本\n如果LED项目占用大楼，今后其他项目就不得不建造新的设施\n估计这种潜在代替的价值并不容易，但至关重要\n把目前空着的大楼无偿分配给LED项目是低估了项目的真实成本，因此在项目现金流的识...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 26,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "应予以",
+      "category": "其他概念",
+      "description": "仍然存在机会成本\n如果LED项目占用大楼，今后其他项目就不得不建造新的设施\n估计这种潜在代替的价值并不容易，但至关重要\n把目前空着的大楼无偿分配给LED项目是低估了项目的真实成本，因此在项目现金流的识...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 26,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "日削月割",
+      "category": "其他概念",
+      "description": "02.3 侵蚀成本 日削月割",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 27,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "传统",
+      "category": "其他概念",
+      "description": "相关现金流的识别——侵蚀成本 侵蚀成本（Erosion Costs）\n新项目预期产生的现金流就必须减去由于传统产品销售额受到的侵蚀而产生的预计现金流的损失 链接前例——侵蚀成本是相关现金流吗",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 28,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "产品",
+      "category": "其他概念",
+      "description": "相关现金流的识别——侵蚀成本 侵蚀成本（Erosion Costs）\n新项目预期产生的现金流就必须减去由于传统产品销售额受到的侵蚀而产生的预计现金流的损失 链接前例——侵蚀成本是相关现金流吗",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 28,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "销售额",
+      "category": "其他概念",
+      "description": "相关现金流的识别——侵蚀成本 侵蚀成本（Erosion Costs）\n新项目预期产生的现金流就必须减去由于传统产品销售额受到的侵蚀而产生的预计现金流的损失 链接前例——侵蚀成本是相关现金流吗",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 28,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "灯具",
+      "category": "其他概念",
+      "description": "侵蚀成本是指由于LED项目的实施，造成的传统灯具潜在销售额的损失\n销售额侵蚀引致原因\n光华照明公司生产新型灯→此侵蚀成本为相关成本\n竞争公司决定生产与光华照明公司传统灯具直接竞争的新型灯具→此侵蚀成本...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 28,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "问题",
+      "category": "其他概念",
+      "description": "侵蚀成本是指由于LED项目的实施，造成的传统灯具潜在销售额的损失\n销售额侵蚀引致原因\n光华照明公司生产新型灯→此侵蚀成本为相关成本\n竞争公司决定生产与光华照明公司传统灯具直接竞争的新型灯具→此侵蚀成本...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 28,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "方案",
+      "category": "其他概念",
+      "description": "换句话说，如果光华照明公司不接受项目，该采取什么方案",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 28,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "势必会",
+      "category": "其他概念",
+      "description": "光华照明公司的管理者认为一定的销售额侵蚀势必会发生（无论是否生产新型灯）→类似于沉没成本\n生产新型灯才导致传统灯具销售额的损失→相关成本、增量成本",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 28,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "分门别类",
+      "category": "其他概念",
+      "description": "02.4 已分配成本 分门别类",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 29,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "惠及",
+      "category": "其他概念",
+      "description": "相关现金流的识别——已分配成本 已分配成本（Allocated Costs）\n在资本预算过程中，有时一项支出会惠及到很多不同的项目，但是，只有该支出是作为一个项目的增量现金流时，才能记入该项目中 示例...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 30,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "新建",
+      "category": "其他概念",
+      "description": "相关现金流的识别——已分配成本 已分配成本（Allocated Costs）\n在资本预算过程中，有时一项支出会惠及到很多不同的项目，但是，只有该支出是作为一个项目的增量现金流时，才能记入该项目中 示例...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 30,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "生产线",
+      "category": "其他概念",
+      "description": "相关现金流的识别——已分配成本 已分配成本（Allocated Costs）\n在资本预算过程中，有时一项支出会惠及到很多不同的项目，但是，只有该支出是作为一个项目的增量现金流时，才能记入该项目中 示例...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 30,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "工程师",
+      "category": "其他概念",
+      "description": "相关现金流的识别——已分配成本 已分配成本（Allocated Costs）\n在资本预算过程中，有时一项支出会惠及到很多不同的项目，但是，只有该支出是作为一个项目的增量现金流时，才能记入该项目中 示例...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 30,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "加班费",
+      "category": "其他概念",
+      "description": "5名工程师的工资没有因为承担了新任务而变化→他们的工资是已分配成本→不能算作新生产线的成本→在计算现金流时不予以考虑\n新项目需要工程师们加班，其加班费是由这个新项目引起→根据相关/不相关原则，加班费应...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 30,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "借鸡生蛋",
+      "category": "其他概念",
+      "description": "02.5 筹资成本 借鸡生蛋",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 31,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "投资者",
+      "category": "投融资概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 32,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "关心",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 32,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "资金",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 32,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "法分析",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 32,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "回报率",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 32,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "双重",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 32,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "分子",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 32,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "分母",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 32,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "结论",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 32,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "资本",
+      "category": "其他概念",
+      "description": "相关现金流的识别——筹资成本 来自于项目的现金流（投资相关现金流）VS资本提供者的现金流（筹资相关现金流）\n考虑一个需要1000元的初始现金流出，能产生1200元的未来现金流入的一年期投资",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 33,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "提供者",
+      "category": "其他概念",
+      "description": "相关现金流的识别——筹资成本 来自于项目的现金流（投资相关现金流）VS资本提供者的现金流（筹资相关现金流）\n考虑一个需要1000元的初始现金流出，能产生1200元的未来现金流入的一年期投资",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 33,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "利率",
+      "category": "其他概念",
+      "description": "假设投资的1000元资金是以10％的利率借来的",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 33,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "银行",
+      "category": "其他概念",
+      "description": "公司从银行借入1000元（初始现金流入）为项目提供资金，在年底偿还1100元（年底的现金流出）",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 33,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "信息",
+      "category": "其他概念",
+      "description": "现金流及净现值信息分别如下表所示： 表5-1  投资与筹资相关现金流 净现值角度：与筹资决策相关的现金流的净现值为0→项目的净现值（只考虑投资决策）与同时考虑投资决策和筹资决策的现金流的净现值相同\n如...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 33,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "角度",
+      "category": "其他概念",
+      "description": "现金流及净现值信息分别如下表所示： 表5-1  投资与筹资相关现金流 净现值角度：与筹资决策相关的现金流的净现值为0→项目的净现值（只考虑投资决策）与同时考虑投资决策和筹资决策的现金流的净现值相同\n如...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 33,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "财务",
+      "category": "财务概念",
+      "description": "相关现金流的估算 净现值法（Net Present Value, NPV）是评估投资项目财务可行性的一种方法",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 36,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "可行性",
+      "category": "其他概念",
+      "description": "相关现金流的估算 净现值法（Net Present Value, NPV）是评估投资项目财务可行性的一种方法",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 36,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "方法",
+      "category": "其他概念",
+      "description": "相关现金流的估算 净现值法（Net Present Value, NPV）是评估投资项目财务可行性的一种方法",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 36,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "现值",
+      "category": "其他概念",
+      "description": "相关现金流的估算 净现值法（Net Present Value, NPV）是评估投资项目财务可行性的一种方法",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 36,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "原理",
+      "category": "其他概念",
+      "description": "03.1 自由现金流的计算原理 深入理解自由现金流的计算步骤及原理",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 37,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "步骤",
+      "category": "其他概念",
+      "description": "03.1 自由现金流的计算原理 深入理解自由现金流的计算步骤及原理",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 37,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "公式",
+      "category": "其他概念",
+      "description": "公式 相关现金流的估算——计算原理",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 38,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "含义",
+      "category": "其他概念",
+      "description": "自由现金流 相关现金流的估算——计算原理 含义 定义 02 01 自由\n现金流 自由现金流是企业在支付了所有运营费用和资本支出后剩余的现金流量",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 39,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "定义",
+      "category": "其他概念",
+      "description": "自由现金流 相关现金流的估算——计算原理 含义 定义 02 01 自由\n现金流 自由现金流是企业在支付了所有运营费用和资本支出后剩余的现金流量",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 39,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "现金流量",
+      "category": "其他概念",
+      "description": "自由现金流 相关现金流的估算——计算原理 含义 定义 02 01 自由\n现金流 自由现金流是企业在支付了所有运营费用和资本支出后剩余的现金流量",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 39,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "代表",
+      "category": "其他概念",
+      "description": "它代表了企业在没有进一步投资的情况下，能够自由支配的现金",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 39,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "企业财务",
+      "category": "公司概念",
+      "description": "自由现金流是评估企业财务健康和价值的关键指标之一",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 39,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "指标",
+      "category": "其他概念",
+      "description": "自由现金流是评估企业财务健康和价值的关键指标之一",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 39,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "资产",
+      "category": "其他概念",
+      "description": "之所以是“自由”的现金流是因为它代表着项目创造出来的现金流，在扣减了用于项目运营的现金流和长期资产投资的现金流后能够被“自由”地分配给项目的投资者（股东和债权人）的部分",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 39,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "股东",
+      "category": "公司概念",
+      "description": "之所以是“自由”的现金流是因为它代表着项目创造出来的现金流，在扣减了用于项目运营的现金流和长期资产投资的现金流后能够被“自由”地分配给项目的投资者（股东和债权人）的部分",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 1.0,
+      "slide_number": 39,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "债权人",
+      "category": "其他概念",
+      "description": "之所以是“自由”的现金流是因为它代表着项目创造出来的现金流，在扣减了用于项目运营的现金流和长期资产投资的现金流后能够被“自由”地分配给项目的投资者（股东和债权人）的部分",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 39,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "融资",
+      "category": "投融资概念",
+      "description": "自由现金流 相关现金流的估算——计算原理 02 财务健康指标：自由现金流是衡量企业能否自我融资和支付股息的重要指标\n投资决策：投资者和分析师使用自由现金流来评估企业的价值和投资潜力",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 1.0,
+      "slide_number": 40,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "股息",
+      "category": "其他概念",
+      "description": "自由现金流 相关现金流的估算——计算原理 02 财务健康指标：自由现金流是衡量企业能否自我融资和支付股息的重要指标\n投资决策：投资者和分析师使用自由现金流来评估企业的价值和投资潜力",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 40,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "分析师",
+      "category": "其他概念",
+      "description": "自由现金流 相关现金流的估算——计算原理 02 财务健康指标：自由现金流是衡量企业能否自我融资和支付股息的重要指标\n投资决策：投资者和分析师使用自由现金流来评估企业的价值和投资潜力",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 40,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "潜力",
+      "category": "其他概念",
+      "description": "自由现金流 相关现金流的估算——计算原理 02 财务健康指标：自由现金流是衡量企业能否自我融资和支付股息的重要指标\n投资决策：投资者和分析师使用自由现金流来评估企业的价值和投资潜力",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 40,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "风险",
+      "category": "其他概念",
+      "description": "风险评估：正的自由现金流通常表明企业的经营活动是健康的，而持续的负自由现金流可能表明企业面临财务压力",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 40,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "压力",
+      "category": "其他概念",
+      "description": "风险评估：正的自由现金流通常表明企业的经营活动是健康的，而持续的负自由现金流可能表明企业面临财务压力",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 40,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "经常性",
+      "category": "其他概念",
+      "description": "一次性项目：自由现金流可能受到一次性项目的影响，如大规模的资本支出或非经常性收入",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 40,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "行业",
+      "category": "其他概念",
+      "description": "行业差异：不同行业的资本支出模式不同，自由现金流的计算和解释也需要相应调整",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 40,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "模式",
+      "category": "其他概念",
+      "description": "行业差异：不同行业的资本支出模式不同，自由现金流的计算和解释也需要相应调整",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 40,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "重要性",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 40,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "局限性",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 40,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "全部",
+      "category": "其他概念",
+      "description": "相关现金流的估算——计算原理 由公司全部资产创造的现金流，因此又被称为来自于资产的现金流（Cash Flow From Assets）\n来自于资产的现金流=支付给股东的现金流+支付给债权人的现金流\n自...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 41,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "性质",
+      "category": "其他概念",
+      "description": "相关现金流的估算——计算原理 由公司全部资产创造的现金流，因此又被称为来自于资产的现金流（Cash Flow From Assets）\n来自于资产的现金流=支付给股东的现金流+支付给债权人的现金流\n自...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 41,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "诸如",
+      "category": "其他概念",
+      "description": "相关现金流的估算——计算原理 由公司全部资产创造的现金流，因此又被称为来自于资产的现金流（Cash Flow From Assets）\n来自于资产的现金流=支付给股东的现金流+支付给债权人的现金流\n自...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 41,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "利息",
+      "category": "其他概念",
+      "description": "相关现金流的估算——计算原理 由公司全部资产创造的现金流，因此又被称为来自于资产的现金流（Cash Flow From Assets）\n来自于资产的现金流=支付给股东的现金流+支付给债权人的现金流\n自...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 41,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "基本",
+      "category": "其他概念",
+      "description": "下表为一张简化的利润表，基本结构如下： 公式的图解 相关现金流的估算——计算原理 先扣除利息 再交税 税盾（Tax Shield）：\n也叫做税减，即由于利息的存在，导致企业比无利息支付的情况下少缴了税...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 42,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "结构",
+      "category": "其他概念",
+      "description": "下表为一张简化的利润表，基本结构如下： 公式的图解 相关现金流的估算——计算原理 先扣除利息 再交税 税盾（Tax Shield）：\n也叫做税减，即由于利息的存在，导致企业比无利息支付的情况下少缴了税...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 42,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "图解",
+      "category": "其他概念",
+      "description": "下表为一张简化的利润表，基本结构如下： 公式的图解 相关现金流的估算——计算原理 先扣除利息 再交税 税盾（Tax Shield）：\n也叫做税减，即由于利息的存在，导致企业比无利息支付的情况下少缴了税...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 42,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "交税",
+      "category": "其他概念",
+      "description": "下表为一张简化的利润表，基本结构如下： 公式的图解 相关现金流的估算——计算原理 先扣除利息 再交税 税盾（Tax Shield）：\n也叫做税减，即由于利息的存在，导致企业比无利息支付的情况下少缴了税...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 42,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "税盾",
+      "category": "其他概念",
+      "description": "下表为一张简化的利润表，基本结构如下： 公式的图解 相关现金流的估算——计算原理 先扣除利息 再交税 税盾（Tax Shield）：\n也叫做税减，即由于利息的存在，导致企业比无利息支付的情况下少缴了税...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 42,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "税款",
+      "category": "其他概念",
+      "description": "下表为一张简化的利润表，基本结构如下： 公式的图解 相关现金流的估算——计算原理 先扣除利息 再交税 税盾（Tax Shield）：\n也叫做税减，即由于利息的存在，导致企业比无利息支付的情况下少缴了税...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 42,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "财务费用",
+      "category": "财务概念",
+      "description": "然而利润表中的利润是扣除了利息（财务费用）的，怎么办",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 43,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "利息费用",
+      "category": "其他概念",
+      "description": "在项目现金流计算的过程中，使用不考虑利息费用的一个修正的利润表",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 43,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "修正",
+      "category": "其他概念",
+      "description": "在项目现金流计算的过程中，使用不考虑利息费用的一个修正的利润表",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 43,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "财务报表",
+      "category": "财务概念",
+      "description": "由于不是真正的利润表，因此又被称为预测财务报表（Pro Forma Financial Statement）",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 1.0,
+      "slide_number": 43,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "纳税",
+      "category": "其他概念",
+      "description": "税费初步理解 相关现金流的估算——计算原理 纳税属于相关现金流出：如果该投资项目有利润，公司就要因为增加了该投资项目而缴纳更多的税",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 44,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "资本结构",
+      "category": "其他概念",
+      "description": "税费 相关现金流的估算——计算原理 由于是在扣除利息支付前计算的税费，因此项目现金流没有考虑资本结构的影响，在剔除了利息税盾的作用后，这里的所得税并不是利润表中的所得税",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8,
+      "slide_number": 45,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "利息税",
+      "category": "其他概念",
+      "description": "税费 相关现金流的估算——计算原理 由于是在扣除利息支付前计算的税费，因此项目现金流没有考虑资本结构的影响，在剔除了利息税盾的作用后，这里的所得税并不是利润表中的所得税",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 45,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "所得税",
+      "category": "其他概念",
+      "description": "税费 相关现金流的估算——计算原理 由于是在扣除利息支付前计算的税费，因此项目现金流没有考虑资本结构的影响，在剔除了利息税盾的作用后，这里的所得税并不是利润表中的所得税",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 45,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "税率",
+      "category": "其他概念",
+      "description": "直接用EBIT乘以当期有效税率t，即不考虑公司的资本结构，对EBIT直接征税",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 45,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "损益",
+      "category": "其他概念",
+      "description": "02 01 在利润表中当期所得税的基础上进行调整，加回财务费用的税盾，再扣掉非经常损益对应的所得税",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 45,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "表达式",
+      "category": "其他概念",
+      "description": "折旧 相关现金流的估算——计算原理 为了说明对于折旧的处理方法，我们可以进一步将自由现金流的表达式改写为如下这种形式：",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 46,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "形式",
+      "category": "其他概念",
+      "description": "折旧 相关现金流的估算——计算原理 为了说明对于折旧的处理方法，我们可以进一步将自由现金流的表达式改写为如下这种形式：",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 46,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "方式",
+      "category": "其他概念",
+      "description": "处理方式 当公司缴税时，折旧就成为相关因素，因为它减少了公司的应税利润，因此，折旧也具有税盾效应",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 47,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "效应",
+      "category": "其他概念",
+      "description": "处理方式 当公司缴税时，折旧就成为相关因素，因为它减少了公司的应税利润，因此，折旧也具有税盾效应",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 47,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "营运资本",
+      "category": "其他概念",
+      "description": "净营运资本定义 相关现金流的估算——计算原理 净营运资本（Net Working Capital）被定义为流动资产和流动负债之差：\n净营运资本=流动资产（Current Assets）-流动负债（Cu...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8,
+      "slide_number": 48,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "负债",
+      "category": "其他概念",
+      "description": "净营运资本定义 相关现金流的估算——计算原理 净营运资本（Net Working Capital）被定义为流动资产和流动负债之差：\n净营运资本=流动资产（Current Assets）-流动负债（Cu...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 1.0,
+      "slide_number": 48,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "存货",
+      "category": "其他概念",
+      "description": "净营运资本定义 相关现金流的估算——计算原理 净营运资本（Net Working Capital）被定义为流动资产和流动负债之差：\n净营运资本=流动资产（Current Assets）-流动负债（Cu...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 48,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "账款",
+      "category": "其他概念",
+      "description": "净营运资本定义 相关现金流的估算——计算原理 净营运资本（Net Working Capital）被定义为流动资产和流动负债之差：\n净营运资本=流动资产（Current Assets）-流动负债（Cu...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 48,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "应付账款",
+      "category": "其他概念",
+      "description": "流动负债主要包括应付账款（Payables）",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 48,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "限度",
+      "category": "其他概念",
+      "description": "例如持有最低限度的现金水平以应付突发事件、持有一定量的存货来应付可能出现的经营波动",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 49,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "水平",
+      "category": "其他概念",
+      "description": "例如持有最低限度的现金水平以应付突发事件、持有一定量的存货来应付可能出现的经营波动",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 49,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "突发事件",
+      "category": "其他概念",
+      "description": "例如持有最低限度的现金水平以应付突发事件、持有一定量的存货来应付可能出现的经营波动",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 49,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "一定量",
+      "category": "其他概念",
+      "description": "例如持有最低限度的现金水平以应付突发事件、持有一定量的存货来应付可能出现的经营波动",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 49,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "商业",
+      "category": "其他概念",
+      "description": "商业信用（Trade Credit） 产生的背景：企业的经营中的信用交易\n销售出去的商品不能马上收到货款，需要有一个回款周期，从而形成应收账款，这需要占用企业的现金流",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 49,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "信用",
+      "category": "其他概念",
+      "description": "商业信用（Trade Credit） 产生的背景：企业的经营中的信用交易\n销售出去的商品不能马上收到货款，需要有一个回款周期，从而形成应收账款，这需要占用企业的现金流",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 49,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "背景",
+      "category": "其他概念",
+      "description": "商业信用（Trade Credit） 产生的背景：企业的经营中的信用交易\n销售出去的商品不能马上收到货款，需要有一个回款周期，从而形成应收账款，这需要占用企业的现金流",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 49,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "商品",
+      "category": "其他概念",
+      "description": "商业信用（Trade Credit） 产生的背景：企业的经营中的信用交易\n销售出去的商品不能马上收到货款，需要有一个回款周期，从而形成应收账款，这需要占用企业的现金流",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 49,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "货款",
+      "category": "其他概念",
+      "description": "商业信用（Trade Credit） 产生的背景：企业的经营中的信用交易\n销售出去的商品不能马上收到货款，需要有一个回款周期，从而形成应收账款，这需要占用企业的现金流",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 49,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "原材料",
+      "category": "其他概念",
+      "description": "企业购进原材料也不必马上付款，也有一个付款周期，形成应付账款，这相当于通过占用别人的资金来增加自己的现金流",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 49,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "厂商",
+      "category": "其他概念",
+      "description": "含义：是应收账款和应付账款之差，表示信用交易对于厂商的净影响",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 49,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "关系",
+      "category": "其他概念",
+      "description": "净营运资本和商业信用的关系 相关现金流的估算——计算原理 商业信用 应收账款 应付账款 01 02 企业需要更多的现金来支持其信用销售→净营运资本的需求增加 应收账款大于应付账款 企业可以通过延长付款...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 50,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "流动性",
+      "category": "其他概念",
+      "description": "净营运资本和商业信用的关系 相关现金流的估算——计算原理 商业信用 应收账款 应付账款 01 02 企业需要更多的现金来支持其信用销售→净营运资本的需求增加 应收账款大于应付账款 企业可以通过延长付款...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 50,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "能力",
+      "category": "其他概念",
+      "description": "净营运资本和商业信用的关系 相关现金流的估算——计算原理 商业信用 应收账款 应付账款 01 02 企业需要更多的现金来支持其信用销售→净营运资本的需求增加 应收账款大于应付账款 企业可以通过延长付款...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 50,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "存量",
+      "category": "其他概念",
+      "description": "净营运资本的变动 相关现金流的估算——计算原理 但净营运资本是个存量概念，为了将它转换成现金流，我们必须考察它的变动额，即当期的净营运资本减去上一期的净营运资本：\n\n\n\n\n注：在项目结束时，公司不再为...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 51,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "概念",
+      "category": "其他概念",
+      "description": "净营运资本的变动 相关现金流的估算——计算原理 但净营运资本是个存量概念，为了将它转换成现金流，我们必须考察它的变动额，即当期的净营运资本减去上一期的净营运资本：\n\n\n\n\n注：在项目结束时，公司不再为...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 51,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "性支出",
+      "category": "其他概念",
+      "description": "资本性支出 相关现金流的估算——计算原理 定义：资本性支出（Capital Expenditure），是指项目的资本支出或在固定资产上的增量投资",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 52,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "资本化",
+      "category": "其他概念",
+      "description": "会计处理 资本化：当公司进行资本性支出时，这笔支出不会立即作为费用计入利润表，而是作为资产记录在资产负债表上",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 52,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "资产负债表",
+      "category": "其他概念",
+      "description": "会计处理 资本化：当公司进行资本性支出时，这笔支出不会立即作为费用计入利润表，而是作为资产记录在资产负债表上",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8,
+      "slide_number": 52,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "使用寿命",
+      "category": "其他概念",
+      "description": "这样做的目的是反映资产的实际价值和使用寿命",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 52,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "损耗",
+      "category": "其他概念",
+      "description": "折旧：随着时间的推移，这些固定资产会因为使用而逐渐损耗，因此需要通过折旧的方式，将资产的成本在其使用寿命期内平均分摊到每一期的利润表中，作为费用",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 52,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "时会",
+      "category": "其他概念",
+      "description": "资本性支出 相关现金流的估算——计算原理 02 01 资本性支出在发生时会减少公司的现金流量，因为它代表了现金流出",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 53,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "非现金",
+      "category": "其他概念",
+      "description": "这是因为折旧是非现金费用，它减少了利润但并没有实际减少现金",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 53,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "残值",
+      "category": "其他概念",
+      "description": "固定资产残值怎样影响现金流",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 54,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "账面",
+      "category": "其他概念",
+      "description": "固定资产残值影响现金流的计量：使用市场价值还是账面价值计算项目终止时的现金流入",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 54,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "原值",
+      "category": "其他概念",
+      "description": "账面价值：原值减去累计折旧后的剩余价值，反映在公司的财务报表上",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 54,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "杠杆",
+      "category": "其他概念",
+      "description": "自由现金流 相关现金流的估算——计算原理 项目现金流CFt 现金流 自由 无杠杆",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 1.0,
+      "slide_number": 55,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "会计账",
+      "category": "其他概念",
+      "description": "现金流\n折旧、摊销这类非现金的支出只在会计账面上体现，在实际运营中，并未发生实际的现金流出，因此在计算UFCF时，应将此类支出加回",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 56,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "营运",
+      "category": "其他概念",
+      "description": "所以在计算UFCF时，还需要扣除营运资金的变化，以及资本性支出",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 56,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "实务",
+      "category": "其他概念",
+      "description": "在实务中，如有公司有长期经营性资产或长期经营性负债，也应进行调整",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 56,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "经营性",
+      "category": "其他概念",
+      "description": "在实务中，如有公司有长期经营性资产或长期经营性负债，也应进行调整",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 56,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "案例",
+      "category": "其他概念",
+      "description": "03.2 计算案例 实际测算项目的自由现金流",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 57,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "单位",
+      "category": "其他概念",
+      "description": "光华照明公司LED照明项目预测财务报表（单位：千元） 相关现金流的估算——计算案例",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 58,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "盈利",
+      "category": "其他概念",
+      "description": "在项目有盈利时，需要缴税，但是注意到项目的最后一期出现了亏损（第13行亏损139880元），在这种情况下应该如何计算税费呢",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 59,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "国家",
+      "category": "其他概念",
+      "description": "所得税的计算 项目自由现金流估计的基础是编制预测财务报表 多数国家的税务机关允许企业用本年的亏损抵消之前或之后的盈利",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 59,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "税务机关",
+      "category": "其他概念",
+      "description": "所得税的计算 项目自由现金流估计的基础是编制预测财务报表 多数国家的税务机关允许企业用本年的亏损抵消之前或之后的盈利",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 59,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "列支",
+      "category": "其他概念",
+      "description": "这被称为亏损的前转列支（Loss Carryforwards）和亏损的后转列支（Loss Carrybacks），相当于企业由于亏损而少缴了税款，即获得了税负节约，其金额为55950元（139880元...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 59,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "税负",
+      "category": "其他概念",
+      "description": "这被称为亏损的前转列支（Loss Carryforwards）和亏损的后转列支（Loss Carrybacks），相当于企业由于亏损而少缴了税款，即获得了税负节约，其金额为55950元（139880元...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 59,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "节约",
+      "category": "其他概念",
+      "description": "这被称为亏损的前转列支（Loss Carryforwards）和亏损的后转列支（Loss Carrybacks），相当于企业由于亏损而少缴了税款，即获得了税负节约，其金额为55950元（139880元...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 59,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "金额",
+      "category": "其他概念",
+      "description": "这被称为亏损的前转列支（Loss Carryforwards）和亏损的后转列支（Loss Carrybacks），相当于企业由于亏损而少缴了税款，即获得了税负节约，其金额为55950元（139880元...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 59,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "营业",
+      "category": "其他概念",
+      "description": "相关现金流的估算——计算案例 由于要剔除资本结构对现金流估计的影响，因此，第15行税后营业利润是没有扣除利息支付的，因此也被称为无杠杆净利润（Unlevered Net Income）",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 60,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "净利润",
+      "category": "其他概念",
+      "description": "相关现金流的估算——计算案例 由于要剔除资本结构对现金流估计的影响，因此，第15行税后营业利润是没有扣除利息支付的，因此也被称为无杠杆净利润（Unlevered Net Income）",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 60,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "销售收入",
+      "category": "其他概念",
+      "description": "已知项目的净营运资本是下一年预期销售收入的20%，因此销售额在第1年后减少了，营运资本需求也在第1年后随之降低了",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 61,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "前提",
+      "category": "其他概念",
+      "description": "这样，光华照明公司在支持项目销售额的前提下，可不断降低营业周期中现金的投入",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 61,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "结果",
+      "category": "其他概念",
+      "description": "结果是，营运资本需求从第1年到第5年的变化为负",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 61,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "寿命",
+      "category": "其他概念",
+      "description": "项目寿命期内净营运资本变化之和必须等于零，因为公司在项目的持续期内会收回它在营运资本需求上的初始投资",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 61,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "贡献",
+      "category": "其他概念",
+      "description": "换句话说，项目贡献在公司营运资本需求上的现金价值会收回",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 61,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "总额",
+      "category": "其他概念",
+      "description": "资产的转卖价值，又称为残值（Residual Value）或剩余价值（Salvage Value），只有当其与资产的账面价值有差额时，才会影响公司的应纳税总额",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 62,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "计算公式",
+      "category": "其他概念",
+      "description": "在经过了上述的一系列调整，根据自由现金流的计算公式，我们可以得到项目的自由现金流（第22行），给定项目的资本成本10%，我们可以计算项目的净现值： 具体案例 由于项目的净现值为正，故应该接受此项目",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 63,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "稳健性",
+      "category": "其他概念",
+      "description": "04 不确定性与项目分析 使用多种方法保证投资决策结论的稳健性",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 64,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "大量",
+      "category": "其他概念",
+      "description": "不确定性与项目分析 预测风险 解决方法 从前面的讨论可以看出，项目的现金流量预测及资本预算分析是一个相对复杂的过程，且在分析过程中以大量的假定作为前提",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 65,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "盈亏",
+      "category": "其他概念",
+      "description": "在投资决策过程中，我们通常使用盈亏平衡分析、敏感性分析、情景分析、蒙特卡洛模拟法和实物期权与决策树等方法作为补充，以尽可能保证投资决策结论的稳健性",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 65,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "敏感性",
+      "category": "其他概念",
+      "description": "在投资决策过程中，我们通常使用盈亏平衡分析、敏感性分析、情景分析、蒙特卡洛模拟法和实物期权与决策树等方法作为补充，以尽可能保证投资决策结论的稳健性",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 65,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "情景",
+      "category": "其他概念",
+      "description": "在投资决策过程中，我们通常使用盈亏平衡分析、敏感性分析、情景分析、蒙特卡洛模拟法和实物期权与决策树等方法作为补充，以尽可能保证投资决策结论的稳健性",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 65,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "模拟法",
+      "category": "其他概念",
+      "description": "在投资决策过程中，我们通常使用盈亏平衡分析、敏感性分析、情景分析、蒙特卡洛模拟法和实物期权与决策树等方法作为补充，以尽可能保证投资决策结论的稳健性",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 65,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "实物",
+      "category": "其他概念",
+      "description": "在投资决策过程中，我们通常使用盈亏平衡分析、敏感性分析、情景分析、蒙特卡洛模拟法和实物期权与决策树等方法作为补充，以尽可能保证投资决策结论的稳健性",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 65,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "期权",
+      "category": "其他概念",
+      "description": "在投资决策过程中，我们通常使用盈亏平衡分析、敏感性分析、情景分析、蒙特卡洛模拟法和实物期权与决策树等方法作为补充，以尽可能保证投资决策结论的稳健性",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 65,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "决策树",
+      "category": "其他概念",
+      "description": "在投资决策过程中，我们通常使用盈亏平衡分析、敏感性分析、情景分析、蒙特卡洛模拟法和实物期权与决策树等方法作为补充，以尽可能保证投资决策结论的稳健性",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 65,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "参数",
+      "category": "其他概念",
+      "description": "04.1 盈亏平衡分析 通过求得各关键参数的盈亏平衡点为决策提供有益的参考",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 66,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "平衡点",
+      "category": "其他概念",
+      "description": "04.1 盈亏平衡分析 通过求得各关键参数的盈亏平衡点为决策提供有益的参考",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 66,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "有益",
+      "category": "其他概念",
+      "description": "04.1 盈亏平衡分析 通过求得各关键参数的盈亏平衡点为决策提供有益的参考",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 66,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "分析法",
+      "category": "其他概念",
+      "description": "不确定性与项目分析——盈亏平衡分析 盈亏平衡分析法（Break-even Analysis） 与估值联系最为密切的是财务盈亏平衡分析（Financial Break-even Analysis）",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 67,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "估值",
+      "category": "财务概念",
+      "description": "不确定性与项目分析——盈亏平衡分析 盈亏平衡分析法（Break-even Analysis） 与估值联系最为密切的是财务盈亏平衡分析（Financial Break-even Analysis）",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 1.0,
+      "slide_number": 67,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "分析方法",
+      "category": "其他概念",
+      "description": "财务盈亏平衡分析法 1 2 定义：是一种简单的财务分析方法，用于确定企业在没有盈利也没有亏损的情况下，需要达到的最低销售量或销售额",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 67,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "销售量",
+      "category": "其他概念",
+      "description": "财务盈亏平衡分析法 1 2 定义：是一种简单的财务分析方法，用于确定企业在没有盈利也没有亏损的情况下，需要达到的最低销售量或销售额",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 67,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "功能",
+      "category": "其他概念",
+      "description": "功能：帮助企业了解其成本结构，并预测在不同销售水平下的盈利情况",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 67,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "条件",
+      "category": "其他概念",
+      "description": "不确定性与项目分析——盈亏平衡分析 示例 下面列示了LED项目关键变量的财务盈亏平衡点： 从盈亏平衡分析可知，对于LED项目而言，在其他条件不变的情况下，为了保证项目的净现值大于0，则产品的单价不能低...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 68,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "单价",
+      "category": "其他概念",
+      "description": "不确定性与项目分析——盈亏平衡分析 示例 下面列示了LED项目关键变量的财务盈亏平衡点： 从盈亏平衡分析可知，对于LED项目而言，在其他条件不变的情况下，为了保证项目的净现值大于0，则产品的单价不能低...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 68,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "材料",
+      "category": "其他概念",
+      "description": "不确定性与项目分析——盈亏平衡分析 示例 下面列示了LED项目关键变量的财务盈亏平衡点： 从盈亏平衡分析可知，对于LED项目而言，在其他条件不变的情况下，为了保证项目的净现值大于0，则产品的单价不能低...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 68,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "能源",
+      "category": "其他概念",
+      "description": "不确定性与项目分析——盈亏平衡分析 示例 下面列示了LED项目关键变量的财务盈亏平衡点： 从盈亏平衡分析可知，对于LED项目而言，在其他条件不变的情况下，为了保证项目的净现值大于0，则产品的单价不能低...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 68,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "新华",
+      "category": "其他概念",
+      "description": "在上述信息的帮助下，新华照明公司可以更好地组织生产，提高经济效益",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 68,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "经济效益",
+      "category": "其他概念",
+      "description": "在上述信息的帮助下，新华照明公司可以更好地组织生产，提高经济效益",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 68,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "总收入",
+      "category": "其他概念",
+      "description": "定义：会计盈亏平衡点是指企业的总收入刚好覆盖总成本（包括固定成本和变动成本）的点，此时EBIT为零",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 70,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "总成本",
+      "category": "其他概念",
+      "description": "定义：会计盈亏平衡点是指企业的总收入刚好覆盖总成本（包括固定成本和变动成本）的点，此时EBIT为零",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 70,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "区别",
+      "category": "其他概念",
+      "description": "会计盈亏平衡分析与财务盈亏平衡分析的区别 会计盈亏平衡点通常不考虑资金的时间价值和融资成本，而财务盈亏平衡点则需要考虑这些因素 会计盈亏平衡点可能低于财务盈亏平衡点，因为后者需要覆盖包括资本成本在内的...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 70,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "后者",
+      "category": "其他概念",
+      "description": "会计盈亏平衡分析与财务盈亏平衡分析的区别 会计盈亏平衡点通常不考虑资金的时间价值和融资成本，而财务盈亏平衡点则需要考虑这些因素 会计盈亏平衡点可能低于财务盈亏平衡点，因为后者需要覆盖包括资本成本在内的...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 70,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "管理层",
+      "category": "其他概念",
+      "description": "不确定性与项目分析——盈亏平衡分析 补充：会计盈亏平衡分析 会计盈亏平衡分析可以帮助管理层快速判断在不考虑融资成本的情况下，企业需要达到多少销售额才能实现收支平衡",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 1.0,
+      "slide_number": 71,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "盈利性",
+      "category": "其他概念",
+      "description": "它为企业提供了一个简单的盈利性评估工具，尤其是在项目初期或市场不确定性较高时",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 71,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "工具",
+      "category": "其他概念",
+      "description": "它为企业提供了一个简单的盈利性评估工具，尤其是在项目初期或市场不确定性较高时",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 71,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "税收",
+      "category": "其他概念",
+      "description": "它不适用于评估长期投资决策，因为不包含资本成本和税收影响",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 71,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "全面",
+      "category": "其他概念",
+      "description": "局限性 在实际应用中，企业通常会结合两种方法，以获得更全面的项目评估",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 71,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "范围",
+      "category": "其他概念",
+      "description": "04.2 敏感性分析 计算每个重要因素的范围对评价指标的影响",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 72,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "评价",
+      "category": "其他概念",
+      "description": "04.2 敏感性分析 计算每个重要因素的范围对评价指标的影响",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 72,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "大程度",
+      "category": "其他概念",
+      "description": "不确定性与项目分析——敏感性分析 02 01 示例 在项目评估中，我们最关心的评价指标为净现值，因此我们可以通过设定某一关键变量的变化范围，来考察这一变量的变化在多大程度上会使净现值由正转负，从而影响...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 73,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "程度",
+      "category": "其他概念",
+      "description": "不确定性与项目分析——敏感性分析 02 01 示例 在项目评估中，我们最关心的评价指标为净现值，因此我们可以通过设定某一关键变量的变化范围，来考察这一变量的变化在多大程度上会使净现值由正转负，从而影响...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 73,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "销售价格",
+      "category": "其他概念",
+      "description": "项目现金流量的预测 贴现率的选择 销售量的预测、销售价格的预测、变动/固定成本的预测等",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 74,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "集中力量",
+      "category": "其他概念",
+      "description": "现金流预测\n风险 敏感性分析可以帮助我们识别出哪些假设对于项目评价最为重要，这有助于企业集中力量去改善那些被认为最为重要的假设条件",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 74,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "产品价格",
+      "category": "其他概念",
+      "description": "不确定性与项目分析——敏感性分析 示例 以光华照明公司的LED项目为例，我们很关心当产品价格变化的时候，项目的NPV是如何变化的",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 75,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "例子",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 78,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "阈值",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 78,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "关键因素",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 78,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "负数",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 78,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "幅度",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 78,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "意义",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 78,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "经济",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 78,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "模型",
+      "category": "其他概念",
+      "description": "04.4 蒙特卡洛模拟法 检验模型产出有效性",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 79,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "有效性",
+      "category": "其他概念",
+      "description": "04.4 蒙特卡洛模拟法 检验模型产出有效性",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 79,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "法则",
+      "category": "其他概念",
+      "description": "不确定性与项目分析——蒙特卡洛模拟法 净现值法\n净现值法则存在的问题与后果：\n参数假设存在偏差：项目未来现金流的实际估计过程需要对大量参数进行假设（如市场占有率，销量及商品价格增长率等）",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 80,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "偏差",
+      "category": "其他概念",
+      "description": "不确定性与项目分析——蒙特卡洛模拟法 净现值法\n净现值法则存在的问题与后果：\n参数假设存在偏差：项目未来现金流的实际估计过程需要对大量参数进行假设（如市场占有率，销量及商品价格增长率等）",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 80,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "市场占有率",
+      "category": "其他概念",
+      "description": "不确定性与项目分析——蒙特卡洛模拟法 净现值法\n净现值法则存在的问题与后果：\n参数假设存在偏差：项目未来现金流的实际估计过程需要对大量参数进行假设（如市场占有率，销量及商品价格增长率等）",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 80,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "销量",
+      "category": "其他概念",
+      "description": "不确定性与项目分析——蒙特卡洛模拟法 净现值法\n净现值法则存在的问题与后果：\n参数假设存在偏差：项目未来现金流的实际估计过程需要对大量参数进行假设（如市场占有率，销量及商品价格增长率等）",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 80,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "商品价格",
+      "category": "其他概念",
+      "description": "不确定性与项目分析——蒙特卡洛模拟法 净现值法\n净现值法则存在的问题与后果：\n参数假设存在偏差：项目未来现金流的实际估计过程需要对大量参数进行假设（如市场占有率，销量及商品价格增长率等）",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 80,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "增长率",
+      "category": "其他概念",
+      "description": "不确定性与项目分析——蒙特卡洛模拟法 净现值法\n净现值法则存在的问题与后果：\n参数假设存在偏差：项目未来现金流的实际估计过程需要对大量参数进行假设（如市场占有率，销量及商品价格增长率等）",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 80,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "团队",
+      "category": "其他概念",
+      "description": "决策团队对此类参数的假设往往具有主观性",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 80,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "主观性",
+      "category": "其他概念",
+      "description": "决策团队对此类参数的假设往往具有主观性",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 80,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "现实情况",
+      "category": "其他概念",
+      "description": "后果：当现实情况与假设不符时，可能会影响项目估值",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 80,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "环境",
+      "category": "其他概念",
+      "description": "举例来说，预期净现值为正的项目，在实际执行过程中，由于市场环境的变化，实际净现值为负，导致公司价值受损",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 80,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "行情",
+      "category": "其他概念",
+      "description": "但不可忽视的问题是，对不同行情下某一参数或一系列参数的变化本身也是基于决策团队的主观判断的",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 80,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "主观",
+      "category": "其他概念",
+      "description": "决策团队对此类参数的假设往往具有主观性",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 80,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "数值",
+      "category": "其他概念",
+      "description": "蒙特卡洛模拟法是通过对不确定性参数的随机抽样，在统计意义上检验模型产出有效性的数值估计方法",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 80,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "期限",
+      "category": "其他概念",
+      "description": "项目期限为五年，期初投资为100万元",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.8999999999999999,
+      "slide_number": 81,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "根据上述",
+      "category": "其他概念",
+      "description": "该项目的现金流与净现值如下表所示： 表5-7   蒙特卡洛模拟法项目A现金流 根据上述信息，项目A的净现值为：\nNPV=-100+22.73+21.69+20.71+19.77+18.87=3.77万...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 81,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "信心",
+      "category": "其他概念",
+      "description": "但是，公司决策团队对现金流的估计并未有绝对信心",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 82,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "对模型",
+      "category": "其他概念",
+      "description": "（1）设定不确定参数的分布 （2）通过软件程序对参数进行抽样 （3）计算模型产出 (5)对模型产出进行统计分析 利用统计软件，从分布μ中随机抽取一个增长率，如2.71% 假定其它参数不变，计算项目在2...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 82,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "软件",
+      "category": "其他概念",
+      "description": "（1）设定不确定参数的分布 （2）通过软件程序对参数进行抽样 （3）计算模型产出 (5)对模型产出进行统计分析 利用统计软件，从分布μ中随机抽取一个增长率，如2.71% 假定其它参数不变，计算项目在2...",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 82,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "经历",
+      "category": "其他概念",
+      "description": "在经历100次抽样后，项目A的净现值如图5.1所示",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 82,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "概率",
+      "category": "其他概念",
+      "description": "可以发现，项目NPV在大部分情况下均大于0，仅有2%的概率小于0",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 82,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "实际操作",
+      "category": "其他概念",
+      "description": "但在实际操作过程中，需要注意以下几点： （1）问题：蒙特卡洛模拟过程的准确性依赖于对参数分布的估计",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 83,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "对策",
+      "category": "其他概念",
+      "description": "对策：通过多种统计手段提升对参数分布估计的准确性",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 83,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "手段",
+      "category": "其他概念",
+      "description": "对策：通过多种统计手段提升对参数分布估计的准确性",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 83,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "协同",
+      "category": "其他概念",
+      "description": "对策：提前刻画出多个不确定参数的协同关系，再通过对不确定参数集的同时抽样完成模拟过程",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 83,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "选择权",
+      "category": "其他概念",
+      "description": "04.5 实物期权与决策树 对项目进行调整的选择权",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 85,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "存续期",
+      "category": "其他概念",
+      "description": "不确定性与项目分析——实物期权与决策树 贴现现金流模型的假设：对项目进行估值的时候，一个隐含的假设是无论在项目的存续期发生什么，我们都会一直持有这个资产",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 86,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "决策者",
+      "category": "其他概念",
+      "description": "实际情况：项目的决策者往往具有更多的灵活性，他们会根据项目的实际进展情况灵活地调整自己的策略",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 86,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "灵活性",
+      "category": "其他概念",
+      "description": "实际情况：项目的决策者往往具有更多的灵活性，他们会根据项目的实际进展情况灵活地调整自己的策略",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 86,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "策略",
+      "category": "其他概念",
+      "description": "实际情况：项目的决策者往往具有更多的灵活性，他们会根据项目的实际进展情况灵活地调整自己的策略",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 86,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "可能性",
+      "category": "其他概念",
+      "description": "一般而言，考虑了这种可能性的项目，其价值往往高于灵活性不高的项目，如果外部的不确定性越高，这种灵活处置权利的价值越大",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 86,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "权利",
+      "category": "其他概念",
+      "description": "一般而言，考虑了这种可能性的项目，其价值往往高于灵活性不高的项目，如果外部的不确定性越高，这种灵活处置权利的价值越大",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 86,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "生物制药",
+      "category": "其他概念",
+      "description": "甲公司是一家生物制药企业，最近在考虑是否对药物A进行更新研发",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 87,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "药物",
+      "category": "其他概念",
+      "description": "甲公司是一家生物制药企业，最近在考虑是否对药物A进行更新研发",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 87,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "劣势",
+      "category": "其他概念",
+      "description": "若研发失败，甲公司将在市场竞争中处于劣势，每年会遭受25万元的额外亏损",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 87,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "比例",
+      "category": "其他概念",
+      "description": "研发成功与失败的比例分别为50%",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 87,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "刻画",
+      "category": "其他概念",
+      "description": "不确定性与项目分析——实物期权与决策树 图5-2   不考虑实物期权下项目决策树 图5-2的决策树刻画了不包含实物期权的投资决策",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 88,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "规模",
+      "category": "其他概念",
+      "description": "若研发成功，公司会选择在第一年末追加投资300万以扩张生产规模，自第二年起该项目的自由现金流将变为80万元每年",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 89,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "竞争对手",
+      "category": "其他概念",
+      "description": "待到竞争对手的药物专利保护期过期后，再生产药物A",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 91,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "专利",
+      "category": "其他概念",
+      "description": "待到竞争对手的药物专利保护期过期后，再生产药物A",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 91,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "保护期",
+      "category": "其他概念",
+      "description": "待到竞争对手的药物专利保护期过期后，再生产药物A",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 91,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "要点",
+      "category": "其他概念",
+      "description": "05 本章小结 总结要点",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 92,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "著作",
+      "category": "其他概念",
+      "description": "06 延伸阅读 著作分享",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 95,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "思想",
+      "category": "其他概念",
+      "description": "识别和估计项目现金流——延伸阅读 实物期权的思想在项目评估中被广泛使用，但是由于涉及到期权定价理论，所以较为复杂",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 96,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "定价",
+      "category": "其他概念",
+      "description": "识别和估计项目现金流——延伸阅读 实物期权的思想在项目评估中被广泛使用，但是由于涉及到期权定价理论，所以较为复杂",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 96,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "理论",
+      "category": "其他概念",
+      "description": "识别和估计项目现金流——延伸阅读 实物期权的思想在项目评估中被广泛使用，但是由于涉及到期权定价理论，所以较为复杂",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 96,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "文章",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 96,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "技术细节",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 96,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "易读性",
+      "category": "其他概念",
+      "description": "",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 96,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "学后",
+      "category": "其他概念",
+      "description": "07 思考题 学后练习",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 97,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "恒远",
+      "category": "其他概念",
+      "description": "识别和估计项目现金流——思考题 恒远制药公司准备上马一条治疗罕见疾病的新药生产线",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 98,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "制药",
+      "category": "其他概念",
+      "description": "识别和估计项目现金流——思考题 恒远制药公司准备上马一条治疗罕见疾病的新药生产线",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 98,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "疾病",
+      "category": "其他概念",
+      "description": "识别和估计项目现金流——思考题 恒远制药公司准备上马一条治疗罕见疾病的新药生产线",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 98,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "新药",
+      "category": "其他概念",
+      "description": "识别和估计项目现金流——思考题 恒远制药公司准备上马一条治疗罕见疾病的新药生产线",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 98,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "售价",
+      "category": "其他概念",
+      "description": "这种新药预计每年可以销售6000瓶，每瓶售价1000元",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 98,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "陈本",
+      "category": "其他概念",
+      "description": "已知该药的单位可变陈本为400元，项目每年的固定成本为45万元，公司预计该药品将在4年后被新药取代",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 98,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "药品",
+      "category": "其他概念",
+      "description": "已知该药的单位可变陈本为400元，项目每年的固定成本为45万元，公司预计该药品将在4年后被新药取代",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 98,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "直线",
+      "category": "其他概念",
+      "description": "药品生产线固定资产投资125万元，直线折旧法提取折旧，期末残值为10万元",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 98,
+      "subject_area": "公司金融"
+    },
+    {
+      "name": "所得税率",
+      "category": "其他概念",
+      "description": "已知公司使用的所得税率为34%，项目的预期回报为28%，请问公司值得投产这种新药吗",
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "confidence": 0.7,
+      "slide_number": 98,
+      "subject_area": "公司金融"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "利润表的编制基础",
+      "predicate": "定义",
+      "object": "权责发生制",
+      "confidence": 0.9,
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "slide_number": 6,
+      "subject_area": "公司金融"
+    },
+    {
+      "subject": "双重计算问题",
+      "predicate": "定义",
+      "object": "什么？",
+      "confidence": 0.8,
+      "source": "第五章：识别和估计项目现金流.pptx",
+      "slide_number": 33,
+      "subject_area": "公司金融"
+    }
+  ],
+  "hierarchies": [],
+  "statistics": {
+    "total_entities": 361,
+    "total_relations": 2,
+    "total_hierarchies": 0,
+    "entity_categories": {
+      "其他概念": 349,
+      "公司概念": 4,
+      "投融资概念": 4,
+      "财务概念": 4
+    },
+    "relation_types": {
+      "定义": 2
+    }
+  }
+}

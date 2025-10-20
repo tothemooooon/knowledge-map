@@ -1,0 +1,333 @@
+{
+  "processing_time": "2025-10-16 20:22:14",
+  "subjects_processed": [
+    "货币金融学",
+    "公司金融"
+  ],
+  "subject_statistics": {
+    "货币金融学": {
+      "parsed_files": 4,
+      "total_slides": 103,
+      "knowledge_extracted": 1
+    },
+    "公司金融": {
+      "parsed_files": 16,
+      "total_slides": 1347,
+      "knowledge_extracted": 2
+    }
+  },
+  "overall_statistics": {
+    "total_files": 20,
+    "total_slides": 1450,
+    "total_knowledge_documents": 3
+  },
+  "graph_statistics": {
+    "nodes": 633,
+    "edges": 4,
+    "connected_components": 629,
+    "density": 9.998600195972564e-06,
+    "average_degree": 0.01263823064770932,
+    "edge_types": {
+      "影响": 1,
+      "定义": 3
+    }
+  },
+  "knowledge_analysis": {
+    "basic_statistics": {
+      "total_nodes": 633,
+      "total_edges": 4,
+      "connected_components": 629,
+      "density": 9.998600195972564e-06,
+      "average_degree": 0.01263823064770932,
+      "max_degree": 1,
+      "edge_types": {
+        "影响": 1,
+        "定义": 3
+      }
+    },
+    "important_concepts": [
+      {
+        "node": "理论",
+        "score": 0.0011075949367088608,
+        "degree": 1,
+        "category": "其他概念",
+        "description": "",
+        "subject_areas": [
+          "货币金融学",
+          "公司金融"
+        ]
+      },
+      {
+        "node": "否定的",
+        "score": 0.0011075949367088608,
+        "degree": 1,
+        "category": "未知",
+        "description": "",
+        "subject_areas": []
+      },
+      {
+        "node": "权责发生制",
+        "score": 0.0011075949367088608,
+        "degree": 1,
+        "category": "未知",
+        "description": "",
+        "subject_areas": []
+      },
+      {
+        "node": "什么？",
+        "score": 0.0011075949367088608,
+        "degree": 1,
+        "category": "未知",
+        "description": "",
+        "subject_areas": []
+      },
+      {
+        "node": "第5章 利率",
+        "score": 0.0006329113924050633,
+        "degree": 1,
+        "category": "未知",
+        "description": "",
+        "subject_areas": []
+      },
+      {
+        "node": "答案",
+        "score": 0.0006329113924050633,
+        "degree": 1,
+        "category": "其他概念",
+        "description": "",
+        "subject_areas": [
+          "公司金融"
+        ]
+      },
+      {
+        "node": "利润表的编制基础",
+        "score": 0.0006329113924050633,
+        "degree": 1,
+        "category": "未知",
+        "description": "",
+        "subject_areas": []
+      },
+      {
+        "node": "双重计算问题",
+        "score": 0.0006329113924050633,
+        "degree": 1,
+        "category": "未知",
+        "description": "",
+        "subject_areas": []
+      },
+      {
+        "node": "利率",
+        "score": 0.0,
+        "degree": 0,
+        "category": "货币概念",
+        "description": "",
+        "subject_areas": [
+          "货币金融学",
+          "公司金融"
+        ]
+      },
+      {
+        "node": "资产",
+        "score": 0.0,
+        "degree": 0,
+        "category": "其他概念",
+        "description": "第一节 资产需求的决定因素和资产需求理论 一、资产需求的决定因素\n（1）财富(wealth),个人拥有的全部资源，包括所有种类的资产",
+        "subject_areas": [
+          "货币金融学",
+          "公司金融"
+        ]
+      },
+      {
+        "node": "因素",
+        "score": 0.0,
+        "degree": 0,
+        "category": "其他概念",
+        "description": "第一节 资产需求的决定因素和资产需求理论 一、资产需求的决定因素\n（1）财富(wealth),个人拥有的全部资源，包括所有种类的资产",
+        "subject_areas": [
+          "货币金融学",
+          "公司金融"
+        ]
+      },
+      {
+        "node": "财富",
+        "score": 0.0,
+        "degree": 0,
+        "category": "其他概念",
+        "description": "第一节 资产需求的决定因素和资产需求理论 一、资产需求的决定因素\n（1）财富(wealth),个人拥有的全部资源，包括所有种类的资产",
+        "subject_areas": [
+          "货币金融学"
+        ]
+      },
+      {
+        "node": "个人",
+        "score": 0.0,
+        "degree": 0,
+        "category": "其他概念",
+        "description": "第一节 资产需求的决定因素和资产需求理论 一、资产需求的决定因素\n（1）财富(wealth),个人拥有的全部资源，包括所有种类的资产",
+        "subject_areas": [
+          "货币金融学"
+        ]
+      },
+      {
+        "node": "全部",
+        "score": 0.0,
+        "degree": 0,
+        "category": "其他概念",
+        "description": "第一节 资产需求的决定因素和资产需求理论 一、资产需求的决定因素\n（1）财富(wealth),个人拥有的全部资源，包括所有种类的资产",
+        "subject_areas": [
+          "货币金融学",
+          "公司金融"
+        ]
+      },
+      {
+        "node": "资源",
+        "score": 0.0,
+        "degree": 0,
+        "category": "其他概念",
+        "description": "第一节 资产需求的决定因素和资产需求理论 一、资产需求的决定因素\n（1）财富(wealth),个人拥有的全部资源，包括所有种类的资产",
+        "subject_areas": [
+          "货币金融学",
+          "公司金融"
+        ]
+      },
+      {
+        "node": "种类",
+        "score": 0.0,
+        "degree": 0,
+        "category": "其他概念",
+        "description": "第一节 资产需求的决定因素和资产需求理论 一、资产需求的决定因素\n（1）财富(wealth),个人拥有的全部资源，包括所有种类的资产",
+        "subject_areas": [
+          "货币金融学",
+          "公司金融"
+        ]
+      },
+      {
+        "node": "回报率",
+        "score": 0.0,
+        "degree": 0,
+        "category": "其他概念",
+        "description": "（2）预期回报率(expected return),即与其他资产相比，某种资产在下一期的预期收益",
+        "subject_areas": [
+          "货币金融学",
+          "公司金融"
+        ]
+      },
+      {
+        "node": "收益",
+        "score": 0.0,
+        "degree": 0,
+        "category": "其他概念",
+        "description": "（2）预期回报率(expected return),即与其他资产相比，某种资产在下一期的预期收益",
+        "subject_areas": [
+          "货币金融学",
+          "公司金融"
+        ]
+      },
+      {
+        "node": "风险",
+        "score": 0.0,
+        "degree": 0,
+        "category": "其他概念",
+        "description": "（3）风险(risk),与其它资产相比，某种资产收益率的不确定性水平",
+        "subject_areas": [
+          "货币金融学",
+          "公司金融"
+        ]
+      },
+      {
+        "node": "收益率",
+        "score": 0.0,
+        "degree": 0,
+        "category": "其他概念",
+        "description": "（3）风险(risk),与其它资产相比，某种资产收益率的不确定性水平",
+        "subject_areas": [
+          "货币金融学",
+          "公司金融"
+        ]
+      }
+    ],
+    "category_distribution": {
+      "categories": {
+        "货币概念": 6,
+        "其他概念": 606,
+        "金融工具": 2,
+        "金融机构": 1,
+        "未知": 6,
+        "投融资概念": 3,
+        "公司概念": 4,
+        "财务概念": 5
+      },
+      "total_categories": 8,
+      "dominant_category": [
+        "其他概念",
+        606
+      ]
+    },
+    "subject_distribution": {
+      "subjects": {
+        "货币金融学": 94,
+        "公司金融": 582
+      },
+      "total_subjects": 2,
+      "interdisciplinary_nodes": 49
+    },
+    "connectivity_analysis": {
+      "strong_components": 633,
+      "weak_components": 629,
+      "largest_component_size": 2,
+      "isolated_nodes": 625
+    },
+    "knowledge_clusters": [
+      {
+        "cluster_id": 0,
+        "size": 2,
+        "nodes": [
+          "第5章 利率",
+          "理论"
+        ],
+        "density": 0.5,
+        "main_categories": [
+          "未知",
+          "其他概念"
+        ]
+      },
+      {
+        "cluster_id": 1,
+        "size": 2,
+        "nodes": [
+          "答案",
+          "否定的"
+        ],
+        "density": 0.5,
+        "main_categories": [
+          "其他概念",
+          "未知"
+        ]
+      },
+      {
+        "cluster_id": 2,
+        "size": 2,
+        "nodes": [
+          "利润表的编制基础",
+          "权责发生制"
+        ],
+        "density": 0.5,
+        "main_categories": [
+          "未知"
+        ]
+      },
+      {
+        "cluster_id": 3,
+        "size": 2,
+        "nodes": [
+          "双重计算问题",
+          "什么？"
+        ],
+        "density": 0.5,
+        "main_categories": [
+          "未知"
+        ]
+      }
+    ]
+  }
+}
